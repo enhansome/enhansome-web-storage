@@ -117,7 +117,7 @@
                             "open_issues": 6,
                             "owner": "ItsBenCodes",
                             "repo": "cookies",
-                            "stars": 214,
+                            "stars": 215,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T12:44:21.421Z"
@@ -263,7 +263,7 @@
                             "open_issues": 20,
                             "owner": "softvar",
                             "repo": "secure-ls",
-                            "stars": 672,
+                            "stars": 673,
                             "topics": [
                               "aes-encryption",
                               "compressed-data",
@@ -574,7 +574,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T17:20:25.541Z",
+    "last_updated": "2026-12-02T22:40:17.851Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: Everything you need to know about Client-side Storage.",
