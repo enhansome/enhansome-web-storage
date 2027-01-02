@@ -26,11 +26,11 @@
                             "id": 32531480,
                             "language": "JavaScript",
                             "license": "MIT",
-                            "last_commit": "2026-11-09T21:32:30Z",
-                            "open_issues": 16,
+                            "last_commit": "2026-12-29T21:31:52Z",
+                            "open_issues": 9,
                             "owner": "js-cookie",
                             "repo": "js-cookie",
-                            "stars": 22557,
+                            "stars": 22548,
                             "topics": [
                               "cookie",
                               "javascript"
@@ -54,7 +54,7 @@
                             "open_issues": 13,
                             "owner": "ScottHamper",
                             "repo": "Cookies",
-                            "stars": 1761,
+                            "stars": 1759,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T12:44:21.421Z"
@@ -75,7 +75,7 @@
                             "open_issues": 29,
                             "owner": "alfhen",
                             "repo": "vue-cookie",
-                            "stars": 809,
+                            "stars": 808,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T12:44:21.421Z"
@@ -156,10 +156,10 @@
                             "language": "JavaScript",
                             "license": "Apache-2.0",
                             "last_commit": "2024-07-30T20:27:14Z",
-                            "open_issues": 251,
+                            "open_issues": 256,
                             "owner": "localForage",
                             "repo": "localForage",
-                            "stars": 25798,
+                            "stars": 25781,
                             "topics": [
                               "indexeddb",
                               "javascript",
@@ -188,7 +188,7 @@
                             "open_issues": 1,
                             "owner": "addyosmani",
                             "repo": "basket.js",
-                            "stars": 3343,
+                            "stars": 3342,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T12:44:21.421Z"
@@ -209,7 +209,7 @@
                             "open_issues": 25,
                             "owner": "sunnylqm",
                             "repo": "react-native-storage",
-                            "stars": 3030,
+                            "stars": 3029,
                             "topics": [
                               "asyncstorage",
                               "localstorage",
@@ -236,7 +236,7 @@
                             "open_issues": 64,
                             "owner": "grevory",
                             "repo": "angular-local-storage",
-                            "stars": 2791,
+                            "stars": 2788,
                             "topics": [
                               "angular",
                               "angularjs",
@@ -263,7 +263,7 @@
                             "open_issues": 20,
                             "owner": "softvar",
                             "repo": "secure-ls",
-                            "stars": 673,
+                            "stars": 672,
                             "topics": [
                               "aes-encryption",
                               "compressed-data",
@@ -441,7 +441,7 @@
                             "open_issues": 56,
                             "owner": "dollarshaveclub",
                             "repo": "postmate",
-                            "stars": 1920,
+                            "stars": 1919,
                             "topics": [
                               "communicate",
                               "handshake",
@@ -470,7 +470,7 @@
                             "open_issues": 20,
                             "owner": "wingify",
                             "repo": "across-tabs",
-                            "stars": 1669,
+                            "stars": 1668,
                             "topics": [
                               "babel",
                               "browser-tabs",
@@ -536,7 +536,7 @@
                     "open_issues": 20,
                     "owner": "wingify",
                     "repo": "across-tabs",
-                    "stars": 1669,
+                    "stars": 1668,
                     "topics": [
                       "babel",
                       "browser-tabs",
@@ -574,7 +574,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T22:40:17.851Z",
+    "last_updated": "2027-01-02T07:42:47.880Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: Everything you need to know about Client-side Storage.",
@@ -583,10 +583,10 @@
       "language": null,
       "license": null,
       "last_commit": "2024-04-26T11:48:36Z",
-      "open_issues": 5,
+      "open_issues": 4,
       "owner": "softvar",
       "repo": "awesome-web-storage",
-      "stars": 449,
+      "stars": 450,
       "topics": [
         "awesome",
         "awesome-list",
